@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1512-number-of-good-pairs) |
+| [1514-path-with-maximum-probability](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1514-path-with-maximum-probability) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1732-find-the-highest-altitude) |
@@ -283,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0347-top-k-frequent-elements) |
+| [1514-path-with-maximum-probability](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1514-path-with-maximum-probability) |
 | [2974-minimum-number-game](https://github.com/Yogesh-10X/Leetcode_status/tree/master/2974-minimum-number-game) |
 ## Bucket Sort
 |  |
@@ -297,4 +299,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0258-add-digits) |
+## Graph Theory
+|  |
+| ------- |
+| [1514-path-with-maximum-probability](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1514-path-with-maximum-probability) |
+## Shortest Path
+|  |
+| ------- |
+| [1514-path-with-maximum-probability](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1514-path-with-maximum-probability) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1514-path-with-maximum-probability](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1514-path-with-maximum-probability) |
 <!---LeetCode Topics End-->
