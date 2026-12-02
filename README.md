@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0728-self-dividing-numbers) |
+| [0781-rabbits-in-forest](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0781-rabbits-in-forest) |
 | [1137-n-th-tribonacci-number](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1137-n-th-tribonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0055-jump-game) |
+| [0781-rabbits-in-forest](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0781-rabbits-in-forest) |
 | [1903-largest-odd-number-in-string](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1903-largest-odd-number-in-string) |
 ## Array
 |  |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0347-top-k-frequent-elements) |
+| [0781-rabbits-in-forest](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0781-rabbits-in-forest) |
 | [0867-transpose-matrix](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0867-transpose-matrix) |
 | [0905-sort-array-by-parity](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0977-squares-of-a-sorted-array) |
@@ -157,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0771-jewels-and-stones) |
+| [0781-rabbits-in-forest](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0781-rabbits-in-forest) |
 | [1122-relative-sort-array](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1122-relative-sort-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1512-number-of-good-pairs](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1512-number-of-good-pairs) |
