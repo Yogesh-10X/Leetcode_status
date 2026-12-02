@@ -302,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0207-course-schedule) |
 | [1514-path-with-maximum-probability](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1514-path-with-maximum-probability) |
 ## Shortest Path
 |  |
@@ -311,4 +312,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1514-path-with-maximum-probability](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1514-path-with-maximum-probability) |
+## Depth-First Search
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0207-course-schedule) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0207-course-schedule) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
