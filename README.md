@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0412-fizz-buzz) |
+| [0420-strong-password-checker](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0420-strong-password-checker) |
 | [0551-student-attendance-record-i](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0551-student-attendance-record-i) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0709-to-lower-case](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0709-to-lower-case) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0055-jump-game) |
+| [0420-strong-password-checker](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0420-strong-password-checker) |
 | [0781-rabbits-in-forest](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0781-rabbits-in-forest) |
 | [1903-largest-odd-number-in-string](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1903-largest-odd-number-in-string) |
 ## Array
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0355-design-twitter) |
 | [0407-trapping-rain-water-ii](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0420-strong-password-checker) |
 | [1514-path-with-maximum-probability](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1514-path-with-maximum-probability) |
 | [2974-minimum-number-game](https://github.com/Yogesh-10X/Leetcode_status/tree/master/2974-minimum-number-game) |
 ## Bucket Sort
