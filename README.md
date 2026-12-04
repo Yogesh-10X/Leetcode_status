@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0268-missing-number) |
+| [0322-coin-change](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0347-top-k-frequent-elements) |
 | [0781-rabbits-in-forest](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0781-rabbits-in-forest) |
 | [0867-transpose-matrix](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0867-transpose-matrix) |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
@@ -347,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0102-binary-tree-level-order-traversal) |
 | [0207-course-schedule](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0322-coin-change) |
 ## Topological Sort
 |  |
 | ------- |
@@ -382,4 +385,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0075-sort-colors) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
