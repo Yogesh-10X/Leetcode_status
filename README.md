@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0012-integer-to-roman) |
 | [0066-plus-one](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0202-happy-number) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0049-group-anagrams) |
+| [0067-add-binary](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0140-word-break-ii) |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0342-power-of-four) |
@@ -266,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0682-baseball-game) |
