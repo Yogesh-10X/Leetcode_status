@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0268-missing-number) |
 | [0322-coin-change](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0347-top-k-frequent-elements) |
+| [0407-trapping-rain-water-ii](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0407-trapping-rain-water-ii) |
 | [0682-baseball-game](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0682-baseball-game) |
 | [0781-rabbits-in-forest](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0781-rabbits-in-forest) |
 | [0867-transpose-matrix](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0867-transpose-matrix) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0407-trapping-rain-water-ii](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0407-trapping-rain-water-ii) |
 | [0867-transpose-matrix](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1672-richest-customer-wealth](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1672-richest-customer-wealth) |
@@ -329,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0355-design-twitter) |
+| [0407-trapping-rain-water-ii](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0407-trapping-rain-water-ii) |
 | [1514-path-with-maximum-probability](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1514-path-with-maximum-probability) |
 | [2974-minimum-number-game](https://github.com/Yogesh-10X/Leetcode_status/tree/master/2974-minimum-number-game) |
 ## Bucket Sort
@@ -369,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0322-coin-change) |
+| [0407-trapping-rain-water-ii](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0407-trapping-rain-water-ii) |
 ## Topological Sort
 |  |
 | ------- |
