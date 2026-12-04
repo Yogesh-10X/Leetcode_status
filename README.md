@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0066-plus-one) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0227-basic-calculator-ii) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0125-valid-palindrome) |
@@ -277,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -393,4 +397,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0322-coin-change) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
