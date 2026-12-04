@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0021-merge-two-sorted-lists) |
+| [0146-lru-cache](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0146-lru-cache) |
 | [0355-design-twitter](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0355-design-twitter) |
 ## Recursion
 |  |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0049-group-anagrams) |
+| [0146-lru-cache](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0242-valid-anagram) |
@@ -359,5 +361,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0146-lru-cache) |
 | [0355-design-twitter](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0355-design-twitter) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
