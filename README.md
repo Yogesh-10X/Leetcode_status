@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0268-missing-number) |
 | [0322-coin-change](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0347-top-k-frequent-elements) |
+| [0682-baseball-game](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0682-baseball-game) |
 | [0781-rabbits-in-forest](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0781-rabbits-in-forest) |
 | [0867-transpose-matrix](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0867-transpose-matrix) |
 | [0905-sort-array-by-parity](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0905-sort-array-by-parity) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0227-basic-calculator-ii) |
+| [0682-baseball-game](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0682-baseball-game) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Hash Table
 |  |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0412-fizz-buzz) |
+| [0682-baseball-game](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0682-baseball-game) |
 | [0867-transpose-matrix](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0867-transpose-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1920-build-array-from-permutation](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1920-build-array-from-permutation) |
