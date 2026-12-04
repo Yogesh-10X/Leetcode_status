@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0021-merge-two-sorted-lists) |
+| [0355-design-twitter](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0355-design-twitter) |
 ## Recursion
 |  |
 | ------- |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0347-top-k-frequent-elements) |
+| [0355-design-twitter](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0355-design-twitter) |
 | [0387-first-unique-character-in-a-string](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0771-jewels-and-stones) |
@@ -294,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0347-top-k-frequent-elements) |
+| [0355-design-twitter](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0355-design-twitter) |
 | [1514-path-with-maximum-probability](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1514-path-with-maximum-probability) |
 | [2974-minimum-number-game](https://github.com/Yogesh-10X/Leetcode_status/tree/master/2974-minimum-number-game) |
 ## Bucket Sort
@@ -348,4 +351,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0226-invert-binary-tree) |
+## Design
+|  |
+| ------- |
+| [0355-design-twitter](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0355-design-twitter) |
 <!---LeetCode Topics End-->
