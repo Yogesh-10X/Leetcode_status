@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0055-jump-game) |
 | [0420-strong-password-checker](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0420-strong-password-checker) |
 | [0781-rabbits-in-forest](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0781-rabbits-in-forest) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1903-largest-odd-number-in-string](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1903-largest-odd-number-in-string) |
 ## Array
 |  |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1122-relative-sort-array) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0771-jewels-and-stones) |
 | [0781-rabbits-in-forest](https://github.com/Yogesh-10X/Leetcode_status/tree/master/0781-rabbits-in-forest) |
 | [1122-relative-sort-array](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1122-relative-sort-array) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1512-number-of-good-pairs](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1512-number-of-good-pairs) |
 | [1748-sum-of-unique-elements](https://github.com/Yogesh-10X/Leetcode_status/tree/master/1748-sum-of-unique-elements) |
